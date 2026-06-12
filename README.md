@@ -1,16 +1,16 @@
-## Hi there 👋
+## hey, I'm Edson!
 
-<!--
-**edsonpetrinijr/edsonpetrinijr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building software for industrial robotics. currently deploying solutions as Advanced Manufacturing Engineering Intern @ Caterpillar Inc.
 
-Here are some ideas to get you started:
+CS @ Georgia Tech · Based in Atlanta (and Piracicaba when back home)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### what I'm working on
+- **AMR control-plane** — fleet orchestration for autonomous robots on factory floors
+- **Cobot integration** — assembly line automation at Caterpillar
+- **Industrial robotics startup** — making AMRs actually work in heavy industry
+
+### stack
+Python · C/C++ · Rust · TypeScript · Linux
+
+### reach out
+[LinkedIn](https://linkedin.com/in/edsonpetrinijr) · edsonpetrinijr@gmail.com
