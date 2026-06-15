@@ -1,6 +1,6 @@
 ## hey, I'm Edson!
 
-Building software for industrial robotics. currently deploying solutions as Advanced Manufacturing Engineering Intern @ Caterpillar Inc.
+Building software for industrial robotics. Currently deploying solutions as Advanced Manufacturing Engineering Intern @ Caterpillar Inc.
 
 CS @ Georgia Tech · Based in Atlanta (and Piracicaba when back home)
 
