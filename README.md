@@ -1,16 +1,18 @@
-## hey, I'm Edson!
+## Hi, I'm Edson
 
-Building software for industrial robotics. Currently deploying solutions as Advanced Manufacturing Engineering Intern @ Caterpillar Inc.
+CS @ Georgia Tech. I build software for autonomous robots, mostly the kind that end up working in factories.
 
-CS @ Georgia Tech · Based in Atlanta (and Piracicaba when back home)
+### Projects
+- **[humanoid-boxing-sim](https://github.com/edsonpetrinijr/humanoid-boxing-sim)**: I box in front of a webcam and a Unitree G1 humanoid copies me in MuJoCo, with physics and balance from an RL tracking policy.
+- **[autonomous-car](https://github.com/edsonpetrinijr/autonomous-car)**: a self-driving stack built from first principles: vehicle model, control, filtering, LiDAR, learned drivers, KITTI and CARLA.
+- **[bd-twins](https://github.com/edsonpetrinijr/bd-twins)**: Boston Dynamics robots (electric Atlas, Spot, Stretch) rebuilt in MuJoCo from public data.
+- **[nhrl-vision](https://github.com/edsonpetrinijr/nhrl-vision)**: tracks combat robots on the arena floor by fusing the six fixed cameras of the NHRL cage.
+- **[reaction-wheel-drone-sim](https://github.com/edsonpetrinijr/reaction-wheel-drone-sim)**: can a single-rotor drone fly on reaction wheels alone? A physics model and controllability analysis to find out.
 
-### what I'm working on
-- **AMR control-plane** — fleet orchestration for autonomous robots on factory floors
-- **Cobot integration** — assembly line automation at Caterpillar
-- **Industrial robotics startup** — making AMRs actually work in heavy industry
+### Background
+Previously Advanced Manufacturing Engineering Intern at Caterpillar Brasil, working on robotics and automation on the production line. Robotics competitions since high school (OBR, FIRST LEGO League, São Paulo Skills).
 
-### stack
-Python · C/C++ · Rust · TypeScript · Linux
+### Stack
+Python · C/C++ · TypeScript · MuJoCo · ROS 2 · Linux
 
-### reach out
-[LinkedIn](https://linkedin.com/in/edsonpetrinijr) · edsonpetrinijr@gmail.com
+[LinkedIn](https://linkedin.com/in/edsonpetrinijr)
